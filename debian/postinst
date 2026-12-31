@@ -1,0 +1,27 @@
+#!/bin/sh
+set -e
+
+extension_id='newtabhastag@extension.org'
+extension='/usr/share/newtabhastag/newtabhastag.xpi'
+extension_dir='/usr/lib/mozilla/extensions'
+link="$extension_dir/$extension_id.xpi"
+
+case "$1" in
+    configure)
+        install -d "$extension_dir"
+        if [ -L "$link" ]; then
+            current_target=$(readlink "$link")
+            if [ "$current_target" != "$extension" ]; then
+                echo "Refusing to replace conflicting Firefox extension link: $link" >&2
+                exit 1
+            fi
+        elif [ -e "$link" ]; then
+            echo "Refusing to replace existing Firefox extension: $link" >&2
+            exit 1
+        else
+            ln -s "$extension" "$link"
+        fi
+        ;;
+esac
+
+#DEBHELPER#

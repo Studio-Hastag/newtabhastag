@@ -1,0 +1,104 @@
+{
+  "extensionName": {
+    "message": "علامة تبويب مخصصة جديدة"
+  },
+  "extensionDescription": {
+    "message": "يستبدل صفحة علامة التبويب الجديدة بواجهة مخصصة."
+  },
+  "pageTitle": {
+    "message": "علامة تبويب جديدة"
+  },
+  "greetingMorning": {
+    "message": "صباح الخير"
+  },
+  "greetingLunch": {
+    "message": "استمتع بطعامك"
+  },
+  "greetingAfternoon": {
+    "message": "مساء الخير"
+  },
+  "greetingEvening": {
+    "message": "مساء الخير"
+  },
+  "greetingNight": {
+    "message": "طاب مساؤك"
+  },
+  "photoBy": {
+    "message": "الصورة بواسطة"
+  },
+  "flashChallengeTitle": {
+    "message": "تحدي فلاش"
+  },
+  "reachPrefix": {
+    "message": "يصل"
+  },
+  "winXpSuffix": {
+    "message": "نقطة واكسب 1000 XP!"
+  },
+  "endedText": {
+    "message": "انتهى"
+  },
+  "timeRemaining": {
+    "message": "الوقت المتبقي:"
+  },
+  "winnerSingular": {
+    "message": "الفائز"
+  },
+  "winnersPlural": {
+    "message": "الفائزين"
+  },
+  "dayUnit": {
+    "message": "ي"
+  },
+  "noActiveChallenge": {
+    "message": "لا توجد تحديات في التقدم"
+  },
+  "comeBackSoon": {
+    "message": "عد قريبًا لمحاولة الفوز بـ 1000 XP!"
+  },
+  "accessMiniGames": {
+    "message": "الوصول إلى الألعاب المصغرة"
+  },
+  "miniGamesTitle": {
+    "message": "الألعاب المصغرة - ستوديو هاستاج"
+  },
+  "clickToAccessGames": {
+    "message": "انقر هنا للوصول إلى الألعاب والتحديات"
+  },
+  "firstNameLabel": {
+    "message": "الاسم الأول"
+  },
+  "showFlashLabel": {
+    "message": "شاهد تحدي الفلاش"
+  },
+  "keywordsLabel": {
+    "message": "صور الكلمات الرئيسية"
+  },
+  "searchPlaceholder": {
+    "message": "ابحث في جوجل..."
+  },
+  "optionalPlaceholder": {
+    "message": "خياري..."
+  },
+  "keywordsPlaceholder": {
+    "message": "على سبيل المثال: غروب الشمس في المحيط، مدينة إلكترونية..."
+  },
+  "flashChallengeBadge": {
+    "message": "⚡ تحدي فلاش"
+  },
+  "loadingText": {
+    "message": "تحميل..."
+  },
+  "challengeCompletedBadge": {
+    "message": "🎉 تم تحقيق التحدي بالفعل!"
+  },
+  "modeDefault": {
+    "message": "افتراضيا"
+  },
+  "modeTime": {
+    "message": "اعتمادا على الوقت"
+  },
+  "modeCustom": {
+    "message": "مخصص"
+  }
+}

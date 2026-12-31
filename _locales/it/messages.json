@@ -1,0 +1,104 @@
+{
+  "extensionName": {
+    "message": "Nuova scheda personalizzata"
+  },
+  "extensionDescription": {
+    "message": "Sostituisce la pagina Nuova scheda con un'interfaccia personalizzata."
+  },
+  "pageTitle": {
+    "message": "Nuova scheda"
+  },
+  "greetingMorning": {
+    "message": "Buongiorno"
+  },
+  "greetingLunch": {
+    "message": "Goditi il ​​tuo cibo"
+  },
+  "greetingAfternoon": {
+    "message": "Buon pomeriggio"
+  },
+  "greetingEvening": {
+    "message": "Buonasera"
+  },
+  "greetingNight": {
+    "message": "Buona notte"
+  },
+  "photoBy": {
+    "message": "Foto di"
+  },
+  "flashChallengeTitle": {
+    "message": "Sfida lampo"
+  },
+  "reachPrefix": {
+    "message": "Portata"
+  },
+  "winXpSuffix": {
+    "message": "punti e guadagna 1000 XP!"
+  },
+  "endedText": {
+    "message": "Finito"
+  },
+  "timeRemaining": {
+    "message": "Tempo rimanente:"
+  },
+  "winnerSingular": {
+    "message": "vincitore"
+  },
+  "winnersPlural": {
+    "message": "vincitori"
+  },
+  "dayUnit": {
+    "message": "J"
+  },
+  "noActiveChallenge": {
+    "message": "Nessuna sfida in corso"
+  },
+  "comeBackSoon": {
+    "message": "Torna presto per provare a vincere 1000 XP!"
+  },
+  "accessMiniGames": {
+    "message": "Accedi ai minigiochi"
+  },
+  "miniGamesTitle": {
+    "message": "Minigiochi - Studio Hastag"
+  },
+  "clickToAccessGames": {
+    "message": "Clicca qui per accedere ai giochi e alle sfide"
+  },
+  "firstNameLabel": {
+    "message": "Nome"
+  },
+  "showFlashLabel": {
+    "message": "Visualizza la sfida Flash"
+  },
+  "keywordsLabel": {
+    "message": "Parole chiave Immagini"
+  },
+  "searchPlaceholder": {
+    "message": "Cerca su Google..."
+  },
+  "optionalPlaceholder": {
+    "message": "Opzionale..."
+  },
+  "keywordsPlaceholder": {
+    "message": "Esempio: tramonto sull'oceano, città cibernetica..."
+  },
+  "flashChallengeBadge": {
+    "message": "⚡ SFIDA FLASH"
+  },
+  "loadingText": {
+    "message": "Caricamento..."
+  },
+  "challengeCompletedBadge": {
+    "message": "🎉 Sfida già vinta!"
+  },
+  "modeDefault": {
+    "message": "Per impostazione predefinita"
+  },
+  "modeTime": {
+    "message": "A seconda del tempo"
+  },
+  "modeCustom": {
+    "message": "Costume"
+  }
+}

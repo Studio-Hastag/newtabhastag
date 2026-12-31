@@ -1,0 +1,14 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_build:
+	mkdir -p build
+	zip -X -r build/newtabhastag.xpi manifest.json newtab.html script.js style.css icons _locales
+
+override_dh_auto_install:
+	install -D -m 0644 build/newtabhastag.xpi debian/tmp/usr/share/newtabhastag/newtabhastag.xpi
+
+override_dh_auto_clean:
+	rm -rf build

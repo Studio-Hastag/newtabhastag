@@ -1,0 +1,18 @@
+#!/bin/sh
+set -e
+
+extension_id='newtabhastag@extension.org'
+extension='/usr/share/newtabhastag/newtabhastag.xpi'
+extension_dir='/usr/lib/mozilla/extensions'
+link="$extension_dir/$extension_id.xpi"
+
+case "$1" in
+    remove|deconfigure)
+        if [ -L "$link" ] && [ "$(readlink "$link")" = "$extension" ]; then
+            rm "$link"
+            rmdir "$extension_dir" 2>/dev/null || true
+        fi
+        ;;
+esac
+
+#DEBHELPER#

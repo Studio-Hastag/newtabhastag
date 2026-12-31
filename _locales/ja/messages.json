@@ -1,0 +1,104 @@
+{
+  "extensionName": {
+    "message": "新しいカスタムタブ"
+  },
+  "extensionDescription": {
+    "message": "新しいタブ ページをカスタム インターフェイスに置き換えます。"
+  },
+  "pageTitle": {
+    "message": "新しいタブ"
+  },
+  "greetingMorning": {
+    "message": "おはよう"
+  },
+  "greetingLunch": {
+    "message": "お食事をお楽しみください"
+  },
+  "greetingAfternoon": {
+    "message": "こんにちは"
+  },
+  "greetingEvening": {
+    "message": "こんばんは"
+  },
+  "greetingNight": {
+    "message": "おやすみ"
+  },
+  "photoBy": {
+    "message": "写真提供者"
+  },
+  "flashChallengeTitle": {
+    "message": "フラッシュチャレンジ"
+  },
+  "reachPrefix": {
+    "message": "到着"
+  },
+  "winXpSuffix": {
+    "message": "ポイントを獲得して 1000 XP を獲得しましょう!"
+  },
+  "endedText": {
+    "message": "終了した"
+  },
+  "timeRemaining": {
+    "message": "残り時間:"
+  },
+  "winnerSingular": {
+    "message": "勝者"
+  },
+  "winnersPlural": {
+    "message": "勝者"
+  },
+  "dayUnit": {
+    "message": "j"
+  },
+  "noActiveChallenge": {
+    "message": "進行中のチャレンジはありません"
+  },
+  "comeBackSoon": {
+    "message": "すぐに戻ってきて 1000 XP を獲得しましょう!"
+  },
+  "accessMiniGames": {
+    "message": "ミニゲームにアクセスする"
+  },
+  "miniGamesTitle": {
+    "message": "ミニゲーム - スタジオハッシュタグ"
+  },
+  "clickToAccessGames": {
+    "message": "ゲームやチャレンジにアクセスするにはここをクリックしてください"
+  },
+  "firstNameLabel": {
+    "message": "ファーストネーム"
+  },
+  "showFlashLabel": {
+    "message": "フラッシュチャレンジを見る"
+  },
+  "keywordsLabel": {
+    "message": "キーワード 画像"
+  },
+  "searchPlaceholder": {
+    "message": "Googleで検索..."
+  },
+  "optionalPlaceholder": {
+    "message": "オプション..."
+  },
+  "keywordsPlaceholder": {
+    "message": "例: 海の夕日、サイバーシティ..."
+  },
+  "flashChallengeBadge": {
+    "message": "⚡フラッシュチャレンジ"
+  },
+  "loadingText": {
+    "message": "読み込み中..."
+  },
+  "challengeCompletedBadge": {
+    "message": "🎉 課題はすでに達成されました!"
+  },
+  "modeDefault": {
+    "message": "デフォルトでは"
+  },
+  "modeTime": {
+    "message": "時期によっては"
+  },
+  "modeCustom": {
+    "message": "カスタム"
+  }
+}

@@ -1,0 +1,17 @@
+Source: newtabhastag
+Section: web
+Priority: optional
+Maintainer: Studio Hastag <contact@hastag.fr>
+Build-Depends: debhelper-compat (= 13), zip
+Standards-Version: 4.7.4
+Homepage: https://github.com/Studio-Hastag/newtabhastag
+Rules-Requires-Root: no
+
+Package: newtabhastag
+Architecture: all
+Depends: firefox (>= 142.0) | firefox-esr (>= 142.0), ${misc:Depends}
+Description: custom new-tab page extension for Firefox on MythicOS
+ Replaces Firefox's default new-tab page with the localized MythicOS
+ custom new-tab interface. The extension is registered system-wide for
+ Firefox installations that use the standard Mozilla extensions directory.
+

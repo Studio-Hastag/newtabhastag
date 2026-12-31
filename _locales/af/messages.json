@@ -1,0 +1,104 @@
+{
+  "extensionName": {
+    "message": "Nuwe gepasmaakte oortjie"
+  },
+  "extensionDescription": {
+    "message": "Vervang die nuwe oortjiebladsy met 'n pasgemaakte koppelvlak."
+  },
+  "pageTitle": {
+    "message": "Nuwe oortjie"
+  },
+  "greetingMorning": {
+    "message": "Goeie more"
+  },
+  "greetingLunch": {
+    "message": "Geniet jou kos"
+  },
+  "greetingAfternoon": {
+    "message": "Goeie middag"
+  },
+  "greetingEvening": {
+    "message": "Goeienaand"
+  },
+  "greetingNight": {
+    "message": "Goeie nag"
+  },
+  "photoBy": {
+    "message": "Foto deur"
+  },
+  "flashChallengeTitle": {
+    "message": "Flitsuitdaging"
+  },
+  "reachPrefix": {
+    "message": "Bereik"
+  },
+  "winXpSuffix": {
+    "message": "punte en verdien 1000 XP!"
+  },
+  "endedText": {
+    "message": "Klaar"
+  },
+  "timeRemaining": {
+    "message": "Tyd wat oorbly:"
+  },
+  "winnerSingular": {
+    "message": "wenner"
+  },
+  "winnersPlural": {
+    "message": "wenners"
+  },
+  "dayUnit": {
+    "message": "j"
+  },
+  "noActiveChallenge": {
+    "message": "Geen uitdagings aan die gang nie"
+  },
+  "comeBackSoon": {
+    "message": "Kom gou terug om 1000 XP te probeer wen!"
+  },
+  "accessMiniGames": {
+    "message": "Toegang tot die mini-speletjies"
+  },
+  "miniGamesTitle": {
+    "message": "Mini Speletjies - Studio Hastag"
+  },
+  "clickToAccessGames": {
+    "message": "Klik hier om toegang tot die speletjies en uitdagings te kry"
+  },
+  "firstNameLabel": {
+    "message": "Voornaam"
+  },
+  "showFlashLabel": {
+    "message": "Kyk na Flash Challenge"
+  },
+  "keywordsLabel": {
+    "message": "Sleutelwoorde Beelde"
+  },
+  "searchPlaceholder": {
+    "message": "Soek op Google..."
+  },
+  "optionalPlaceholder": {
+    "message": "Opsioneel..."
+  },
+  "keywordsPlaceholder": {
+    "message": "Bv: oseaan sonsondergang, kuberstad ..."
+  },
+  "flashChallengeBadge": {
+    "message": "⚡ FLITSUITDAGING"
+  },
+  "loadingText": {
+    "message": "Laai tans..."
+  },
+  "challengeCompletedBadge": {
+    "message": "🎉 Uitdaging reeds ontmoet!"
+  },
+  "modeDefault": {
+    "message": "By verstek"
+  },
+  "modeTime": {
+    "message": "Afhangende van die tyd"
+  },
+  "modeCustom": {
+    "message": "Pasgemaak"
+  }
+}
