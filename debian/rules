@@ -1,14 +1,19 @@
 #!/usr/bin/make -f
 
+PACKAGE_VERSION := $(shell dpkg-parsechangelog -S Version)
+SIGNED_XPI := xpi/$(PACKAGE_VERSION).xpi
+
 %:
 	dh $@
 
 override_dh_auto_build:
-	mkdir -p build
-	zip -X -r build/newtabhastag.xpi manifest.json newtab.html script.js style.css icons _locales
+	@test -f "$(SIGNED_XPI)" || { \
+		echo "Missing signed extension: $(SIGNED_XPI)" >&2; \
+		exit 1; \
+	}
 
 override_dh_auto_install:
-	install -D -m 0644 build/newtabhastag.xpi debian/tmp/usr/share/newtabhastag/newtabhastag.xpi
+	install -D -m 0644 "$(SIGNED_XPI)" debian/tmp/usr/share/newtabhastag/newtabhastag.xpi
 
 override_dh_auto_clean:
 	rm -rf build
