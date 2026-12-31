@@ -5,22 +5,81 @@ extension_id='newtabhastag@extension.org'
 extension='/usr/share/newtabhastag/newtabhastag.xpi'
 extension_dir='/usr/lib/mozilla/extensions'
 link="$extension_dir/$extension_id.xpi"
+firefox_dirs='/usr/lib/firefox /usr/lib/firefox-esr /usr/lib64/firefox /usr/lib64/firefox-esr'
+
+install_extension_link() {
+    target_link=$1
+    target_dir=${target_link%/*}
+
+    install -d "$target_dir"
+    if [ -L "$target_link" ]; then
+        current_target=$(readlink "$target_link")
+        if [ "$current_target" != "$extension" ]; then
+            echo "Refusing to replace conflicting Firefox extension link: $target_link" >&2
+            exit 1
+        fi
+    elif [ -e "$target_link" ]; then
+        echo "Refusing to replace existing Firefox extension: $target_link" >&2
+        exit 1
+    else
+        ln -s "$extension" "$target_link"
+    fi
+}
 
 case "$1" in
     configure)
-        install -d "$extension_dir"
-        if [ -L "$link" ]; then
-            current_target=$(readlink "$link")
-            if [ "$current_target" != "$extension" ]; then
-                echo "Refusing to replace conflicting Firefox extension link: $link" >&2
+        install_extension_link "$link"
+
+        for app_dir in $firefox_dirs; do
+            [ -d "$app_dir" ] || continue
+
+            distribution_dir="$app_dir/distribution"
+            install_extension_link "$distribution_dir/extensions/$extension_id.xpi"
+
+            policy_file="$distribution_dir/policies.json"
+            policy_marker="/var/lib/newtabhastag/firefox-policy-$(basename "$app_dir")"
+            if [ -e "$policy_file" ]; then
+                if [ ! -e "$policy_marker" ] && ! cmp -s "$policy_file" - <<'EOF'
+{
+  "policies": {
+    "Homepage": {
+      "URL": "about:newtab",
+      "StartPage": "homepage-locked",
+      "Locked": true
+    }
+  }
+}
+EOF
+                then
+                    echo "Leaving existing Firefox policies file unchanged: $policy_file" >&2
+                    echo "Merge the NewtabHastag Homepage policy into it to open the custom tab at startup." >&2
+                fi
+                continue
+            fi
+
+            temp_policy=$(mktemp "$distribution_dir/.policies.json.newtabhastag.XXXXXX")
+            cat > "$temp_policy" <<'EOF'
+{
+  "policies": {
+    "Homepage": {
+      "URL": "about:newtab",
+      "StartPage": "homepage-locked",
+      "Locked": true
+    }
+  }
+}
+EOF
+            chmod 0644 "$temp_policy"
+            if ln "$temp_policy" "$policy_file"; then
+                install -d /var/lib/newtabhastag
+                : > "$policy_marker"
+            elif [ ! -e "$policy_file" ]; then
+                rm -f "$temp_policy"
+                echo "Unable to install Firefox startup policy: $policy_file" >&2
                 exit 1
             fi
-        elif [ -e "$link" ]; then
-            echo "Refusing to replace existing Firefox extension: $link" >&2
-            exit 1
-        else
-            ln -s "$extension" "$link"
-        fi
+            rm -f "$temp_policy"
+        done
         ;;
 esac
 
