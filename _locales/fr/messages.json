@@ -1,0 +1,104 @@
+{
+  "extensionName": {
+    "message": "Nouvel Onglet Personnalisé"
+  },
+  "extensionDescription": {
+    "message": "Remplace la page de nouvel onglet par une interface personnalisée."
+  },
+  "pageTitle": {
+    "message": "Nouvel onglet"
+  },
+  "greetingMorning": {
+    "message": "Bonjour"
+  },
+  "greetingLunch": {
+    "message": "Bon Appétit"
+  },
+  "greetingAfternoon": {
+    "message": "Bon Après-midi"
+  },
+  "greetingEvening": {
+    "message": "Bonsoir"
+  },
+  "greetingNight": {
+    "message": "Bonne Nuit"
+  },
+  "photoBy": {
+    "message": "Photo par"
+  },
+  "flashChallengeTitle": {
+    "message": "Défi Flash"
+  },
+  "reachPrefix": {
+    "message": "Atteins"
+  },
+  "winXpSuffix": {
+    "message": "points et gagne 1000 XP !"
+  },
+  "endedText": {
+    "message": "Terminé"
+  },
+  "timeRemaining": {
+    "message": "Temps restant :"
+  },
+  "winnerSingular": {
+    "message": "gagnant"
+  },
+  "winnersPlural": {
+    "message": "gagnants"
+  },
+  "dayUnit": {
+    "message": "j"
+  },
+  "noActiveChallenge": {
+    "message": "Aucun défi en cours"
+  },
+  "comeBackSoon": {
+    "message": "Reviens bientôt pour tenter de gagner 1000 XP !"
+  },
+  "accessMiniGames": {
+    "message": "Accéder aux Minis Jeux"
+  },
+  "miniGamesTitle": {
+    "message": "Minis Jeux - Studio Hastag"
+  },
+  "clickToAccessGames": {
+    "message": "Clique ici pour accéder aux jeux et défis"
+  },
+  "firstNameLabel": {
+    "message": "Prénom"
+  },
+  "showFlashLabel": {
+    "message": "Afficher le Défi Flash"
+  },
+  "keywordsLabel": {
+    "message": "Mots Clés Images"
+  },
+  "searchPlaceholder": {
+    "message": "Rechercher sur Google..."
+  },
+  "optionalPlaceholder": {
+    "message": "Optionnel..."
+  },
+  "keywordsPlaceholder": {
+    "message": "Ex: ocean sunset, cyber city..."
+  },
+  "flashChallengeBadge": {
+    "message": "⚡ DÉFI FLASH"
+  },
+  "loadingText": {
+    "message": "Chargement..."
+  },
+  "challengeCompletedBadge": {
+    "message": "🎉 Défi déjà relevé !"
+  },
+  "modeDefault": {
+    "message": "Par défaut"
+  },
+  "modeTime": {
+    "message": "En fonction de l'heure"
+  },
+  "modeCustom": {
+    "message": "Personnalisé"
+  }
+}

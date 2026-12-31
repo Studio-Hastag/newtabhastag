@@ -1,0 +1,104 @@
+{
+  "extensionName": {
+    "message": "新的自定义选项卡"
+  },
+  "extensionDescription": {
+    "message": "用自定义界面替换新标签页。"
+  },
+  "pageTitle": {
+    "message": "新标签页"
+  },
+  "greetingMorning": {
+    "message": "早上好"
+  },
+  "greetingLunch": {
+    "message": "享受你的食物"
+  },
+  "greetingAfternoon": {
+    "message": "下午好"
+  },
+  "greetingEvening": {
+    "message": "晚上好"
+  },
+  "greetingNight": {
+    "message": "晚安"
+  },
+  "photoBy": {
+    "message": "摄影："
+  },
+  "flashChallengeTitle": {
+    "message": "闪光挑战"
+  },
+  "reachPrefix": {
+    "message": "抵达"
+  },
+  "winXpSuffix": {
+    "message": "积分并赚取 1000 XP！"
+  },
+  "endedText": {
+    "message": "完成的"
+  },
+  "timeRemaining": {
+    "message": "剩余时间："
+  },
+  "winnerSingular": {
+    "message": "优胜者"
+  },
+  "winnersPlural": {
+    "message": "获奖者"
+  },
+  "dayUnit": {
+    "message": "j"
+  },
+  "noActiveChallenge": {
+    "message": "没有正在进行的挑战"
+  },
+  "comeBackSoon": {
+    "message": "尽快回来尝试赢取 1000 XP！"
+  },
+  "accessMiniGames": {
+    "message": "访问小游戏"
+  },
+  "miniGamesTitle": {
+    "message": "迷你游戏 - Studio Hastag"
+  },
+  "clickToAccessGames": {
+    "message": "单击此处访问游戏和挑战"
+  },
+  "firstNameLabel": {
+    "message": "名"
+  },
+  "showFlashLabel": {
+    "message": "查看 Flash 挑战"
+  },
+  "keywordsLabel": {
+    "message": "关键词图片"
+  },
+  "searchPlaceholder": {
+    "message": "在谷歌上搜索..."
+  },
+  "optionalPlaceholder": {
+    "message": "选修的..."
+  },
+  "keywordsPlaceholder": {
+    "message": "例如：海洋日落、网络城市……"
+  },
+  "flashChallengeBadge": {
+    "message": "⚡ 闪光挑战"
+  },
+  "loadingText": {
+    "message": "加载中..."
+  },
+  "challengeCompletedBadge": {
+    "message": "🎉 挑战已经满足！"
+  },
+  "modeDefault": {
+    "message": "默认情况下"
+  },
+  "modeTime": {
+    "message": "根据时间而定"
+  },
+  "modeCustom": {
+    "message": "风俗"
+  }
+}

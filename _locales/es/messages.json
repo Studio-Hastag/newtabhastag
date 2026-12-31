@@ -1,0 +1,104 @@
+{
+  "extensionName": {
+    "message": "Nueva pestaña personalizada"
+  },
+  "extensionDescription": {
+    "message": "Reemplaza la página de nueva pestaña con una interfaz personalizada."
+  },
+  "pageTitle": {
+    "message": "Nueva pestaña"
+  },
+  "greetingMorning": {
+    "message": "Buen día"
+  },
+  "greetingLunch": {
+    "message": "Disfruta tu comida"
+  },
+  "greetingAfternoon": {
+    "message": "Buenas tardes"
+  },
+  "greetingEvening": {
+    "message": "Buenas noches"
+  },
+  "greetingNight": {
+    "message": "Buenas noches"
+  },
+  "photoBy": {
+    "message": "Foto por"
+  },
+  "flashChallengeTitle": {
+    "message": "Desafío relámpago"
+  },
+  "reachPrefix": {
+    "message": "Alcanzar"
+  },
+  "winXpSuffix": {
+    "message": "puntos y gana 1000 XP!"
+  },
+  "endedText": {
+    "message": "Finalizado"
+  },
+  "timeRemaining": {
+    "message": "Tiempo restante:"
+  },
+  "winnerSingular": {
+    "message": "ganador"
+  },
+  "winnersPlural": {
+    "message": "ganadores"
+  },
+  "dayUnit": {
+    "message": "j"
+  },
+  "noActiveChallenge": {
+    "message": "No hay desafíos en progreso"
+  },
+  "comeBackSoon": {
+    "message": "¡Vuelve pronto para intentar ganar 1000 XP!"
+  },
+  "accessMiniGames": {
+    "message": "Accede a los minijuegos"
+  },
+  "miniGamesTitle": {
+    "message": "Minijuegos - Estudio Hastag"
+  },
+  "clickToAccessGames": {
+    "message": "Haz clic aquí para acceder a los juegos y desafíos."
+  },
+  "firstNameLabel": {
+    "message": "Nombre de pila"
+  },
+  "showFlashLabel": {
+    "message": "Ver desafío flash"
+  },
+  "keywordsLabel": {
+    "message": "Imágenes clave"
+  },
+  "searchPlaceholder": {
+    "message": "Busca en Google..."
+  },
+  "optionalPlaceholder": {
+    "message": "Opcional..."
+  },
+  "keywordsPlaceholder": {
+    "message": "Ej: puesta de sol en el océano, ciudad cibernética..."
+  },
+  "flashChallengeBadge": {
+    "message": "⚡ DESAFÍO FLASH"
+  },
+  "loadingText": {
+    "message": "Cargando..."
+  },
+  "challengeCompletedBadge": {
+    "message": "🎉 ¡Reto ya cumplido!"
+  },
+  "modeDefault": {
+    "message": "Por defecto"
+  },
+  "modeTime": {
+    "message": "Dependiendo del tiempo"
+  },
+  "modeCustom": {
+    "message": "Costumbre"
+  }
+}
