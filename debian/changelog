@@ -1,3 +1,9 @@
+newtabhastag (1.6) aurora; urgency=medium
+
+  * Open the custom tab when Firefox starts.
+
+ -- Studio Hastag <contact@hastag.fr>  Fri, 01 Jan 2027 01:39:13 +0100
+
 newtabhastag (1.5) aurora; urgency=medium
 
   * FIX: Use the customized new tab at startup.
