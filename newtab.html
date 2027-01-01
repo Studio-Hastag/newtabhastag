@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="pageTitle">Nouvel onglet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="bg-slider"></div>
+  <div class="overlay"></div>
+
+  <main class="container">
+    <div id="clock" class="clock">00:00</div>
+    <h1 id="greeting" class="greeting">Bonjour !</h1>
+
+    <form class="search-form" action="https://google.com" method="GET">
+      <div class="search-box">
+        <svg class="google-icon" width="20" height="20" viewBox="0 0 24 24">
+          <path fill="#4285F4" d="M23.745 12.27c0-.79-.07-1.54-.19-2.27h-11.3v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/>
+          <path fill="#34A853" d="M12.255 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96h-3.98v3.09C3.515 21.3 7.565 24 12.255 24z"/>
+          <path fill="#FBBC05" d="M5.525 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62h-3.98a11.86 11.86 0 000 10.76l3.98-3.09z"/>
+          <path fill="#EA4335" d="M12.255 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C18.205 1.19 15.495 0 12.255 0c-4.69 0-8.74 2.7-10.71 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/>
+        </svg>
+        <input type="text" name="q" data-i18n-placeholder="searchPlaceholder" placeholder="Rechercher sur Google..." autocomplete="off" autofocus>
+      </div>
+    </form>
+
+    <a id="defi-flash-widget" class="defi-card hidden" href="#" target="_blank" rel="noopener noreferrer">
+      <div class="defi-header" data-i18n="flashChallengeBadge">⚡ DÉFI FLASH</div>
+      <div id="flash-game-name" class="defi-game" data-i18n="loadingText">Chargement...</div>
+      <div id="flash-details" class="defi-body"></div>
+      <div id="flash-meta" class="defi-meta"></div>
+      <div id="flash-won-badge" class="defi-won hidden" data-i18n="challengeCompletedBadge">🎉 Défi déjà relevé !</div>
+    </a>
+  </main>
+
+  <div id="credits" class="credits"></div>
+
+  <div class="settings-wrapper">
+    <div id="settings-panel" class="settings-panel hidden">
+      <div class="setting-row">
+        <label for="user-name-input" data-i18n="firstNameLabel">Prénom</label>
+        <input type="text" id="user-name-input" class="settings-input name-input" data-i18n-placeholder="optionalPlaceholder" placeholder="Optionnel...">
+      </div>
+
+      <hr class="settings-divider">
+
+      <label class="switch-row">
+        <span data-i18n="showFlashLabel">Afficher le Défi Flash</span>
+        <input type="checkbox" id="toggle-defi" checked>
+        <span class="slider"></span>
+      </label>
+
+      <hr class="settings-divider">
+
+      <div class="setting-row">
+        <label for="keywords-mode" data-i18n="keywordsLabel">Mots Clés Images</label>
+        <select id="keywords-mode" class="settings-select">
+          <option value="default" data-i18n="modeDefault">Par défaut</option>
+          <option value="time" data-i18n="modeTime">En fonction de l'heure</option>
+          <option value="custom" data-i18n="modeCustom">Personnalisé</option>
+        </select>
+      </div>
+
+      <div id="custom-keywords-box" class="custom-keywords-box hidden">
+        <input type="text" id="custom-keywords-input" class="settings-input" data-i18n-placeholder="keywordsPlaceholder" placeholder="Ex: ocean sunset, cyber city...">
+        <button type="button" id="save-keywords-btn" class="settings-save-btn">OK</button>
+      </div>
+    </div>
+    <button id="settings-btn" class="settings-btn" title="Paramètres">⚙️</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

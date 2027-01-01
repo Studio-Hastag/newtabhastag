@@ -1,0 +1,104 @@
+{
+  "extensionName": {
+    "message": "New Custom Tab"
+  },
+  "extensionDescription": {
+    "message": "Replaces the new tab page with a custom interface."
+  },
+  "pageTitle": {
+    "message": "New tab"
+  },
+  "greetingMorning": {
+    "message": "Good morning"
+  },
+  "greetingLunch": {
+    "message": "Enjoy your food"
+  },
+  "greetingAfternoon": {
+    "message": "Good afternoon"
+  },
+  "greetingEvening": {
+    "message": "Good evening"
+  },
+  "greetingNight": {
+    "message": "Good night"
+  },
+  "photoBy": {
+    "message": "Photo by"
+  },
+  "flashChallengeTitle": {
+    "message": "Flash Challenge"
+  },
+  "reachPrefix": {
+    "message": "Reach"
+  },
+  "winXpSuffix": {
+    "message": "points and earn 1000 XP!"
+  },
+  "endedText": {
+    "message": "Finished"
+  },
+  "timeRemaining": {
+    "message": "Time remaining:"
+  },
+  "winnerSingular": {
+    "message": "winner"
+  },
+  "winnersPlural": {
+    "message": "winners"
+  },
+  "dayUnit": {
+    "message": "j"
+  },
+  "noActiveChallenge": {
+    "message": "No challenges in progress"
+  },
+  "comeBackSoon": {
+    "message": "Come back soon to try to win 1000 XP!"
+  },
+  "accessMiniGames": {
+    "message": "Access the Mini Games"
+  },
+  "miniGamesTitle": {
+    "message": "Mini Games - Studio Hastag"
+  },
+  "clickToAccessGames": {
+    "message": "Click here to access the games and challenges"
+  },
+  "firstNameLabel": {
+    "message": "First name"
+  },
+  "showFlashLabel": {
+    "message": "View Flash Challenge"
+  },
+  "keywordsLabel": {
+    "message": "Keywords Images"
+  },
+  "searchPlaceholder": {
+    "message": "Search on Google..."
+  },
+  "optionalPlaceholder": {
+    "message": "Optional..."
+  },
+  "keywordsPlaceholder": {
+    "message": "Ex: ocean sunset, cyber city..."
+  },
+  "flashChallengeBadge": {
+    "message": "⚡ FLASH CHALLENGE"
+  },
+  "loadingText": {
+    "message": "Loading..."
+  },
+  "challengeCompletedBadge": {
+    "message": "🎉 Challenge already met!"
+  },
+  "modeDefault": {
+    "message": "By default"
+  },
+  "modeTime": {
+    "message": "Depending on the time"
+  },
+  "modeCustom": {
+    "message": "Custom"
+  }
+}

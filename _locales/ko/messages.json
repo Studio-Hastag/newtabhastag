@@ -1,0 +1,104 @@
+{
+  "extensionName": {
+    "message": "새로운 맞춤 탭"
+  },
+  "extensionDescription": {
+    "message": "새 탭 페이지를 사용자 정의 인터페이스로 바꿉니다."
+  },
+  "pageTitle": {
+    "message": "새 탭"
+  },
+  "greetingMorning": {
+    "message": "좋은 아침이에요"
+  },
+  "greetingLunch": {
+    "message": "음식을 즐기세요"
+  },
+  "greetingAfternoon": {
+    "message": "좋은 오후에요"
+  },
+  "greetingEvening": {
+    "message": "좋은 저녁이에요"
+  },
+  "greetingNight": {
+    "message": "안녕히 주무세요"
+  },
+  "photoBy": {
+    "message": "사진 제공:"
+  },
+  "flashChallengeTitle": {
+    "message": "플래시 챌린지"
+  },
+  "reachPrefix": {
+    "message": "도달하다"
+  },
+  "winXpSuffix": {
+    "message": "포인트를 획득하고 1000 XP를 획득하세요!"
+  },
+  "endedText": {
+    "message": "완성된"
+  },
+  "timeRemaining": {
+    "message": "남은 시간:"
+  },
+  "winnerSingular": {
+    "message": "우승자"
+  },
+  "winnersPlural": {
+    "message": "승자"
+  },
+  "dayUnit": {
+    "message": "j"
+  },
+  "noActiveChallenge": {
+    "message": "진행 중인 챌린지가 없습니다."
+  },
+  "comeBackSoon": {
+    "message": "곧 돌아와서 1000 XP를 획득해 보세요!"
+  },
+  "accessMiniGames": {
+    "message": "미니 게임에 액세스"
+  },
+  "miniGamesTitle": {
+    "message": "미니 게임 - Studio Hastag"
+  },
+  "clickToAccessGames": {
+    "message": "게임과 챌린지에 액세스하려면 여기를 클릭하세요."
+  },
+  "firstNameLabel": {
+    "message": "이름"
+  },
+  "showFlashLabel": {
+    "message": "플래시 챌린지 보기"
+  },
+  "keywordsLabel": {
+    "message": "키워드 이미지"
+  },
+  "searchPlaceholder": {
+    "message": "구글에서 검색해 보세요..."
+  },
+  "optionalPlaceholder": {
+    "message": "선택 과목..."
+  },
+  "keywordsPlaceholder": {
+    "message": "예: 바다의 일몰, 사이버 시티..."
+  },
+  "flashChallengeBadge": {
+    "message": "⚡ 플래시 챌린지"
+  },
+  "loadingText": {
+    "message": "로드 중..."
+  },
+  "challengeCompletedBadge": {
+    "message": "🎉 챌린지는 이미 달성되었습니다!"
+  },
+  "modeDefault": {
+    "message": "기본적으로"
+  },
+  "modeTime": {
+    "message": "시간에 따라"
+  },
+  "modeCustom": {
+    "message": "관습"
+  }
+}

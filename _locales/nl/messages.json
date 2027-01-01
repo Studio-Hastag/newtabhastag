@@ -1,0 +1,104 @@
+{
+  "extensionName": {
+    "message": "Nieuw aangepast tabblad"
+  },
+  "extensionDescription": {
+    "message": "Vervangt de nieuwe tabbladpagina door een aangepaste interface."
+  },
+  "pageTitle": {
+    "message": "Nieuw tabblad"
+  },
+  "greetingMorning": {
+    "message": "Goedemorgen"
+  },
+  "greetingLunch": {
+    "message": "Geniet van je eten"
+  },
+  "greetingAfternoon": {
+    "message": "Goedemiddag"
+  },
+  "greetingEvening": {
+    "message": "Goedeavond"
+  },
+  "greetingNight": {
+    "message": "Welterusten"
+  },
+  "photoBy": {
+    "message": "Foto door"
+  },
+  "flashChallengeTitle": {
+    "message": "Flash-uitdaging"
+  },
+  "reachPrefix": {
+    "message": "Bereik"
+  },
+  "winXpSuffix": {
+    "message": "punten en verdien 1000 XP!"
+  },
+  "endedText": {
+    "message": "Afgerond"
+  },
+  "timeRemaining": {
+    "message": "Resterende tijd:"
+  },
+  "winnerSingular": {
+    "message": "winnaar"
+  },
+  "winnersPlural": {
+    "message": "winnaars"
+  },
+  "dayUnit": {
+    "message": "J"
+  },
+  "noActiveChallenge": {
+    "message": "Er zijn geen uitdagingen in uitvoering"
+  },
+  "comeBackSoon": {
+    "message": "Kom snel terug en probeer 1000 XP te winnen!"
+  },
+  "accessMiniGames": {
+    "message": "Toegang tot de minigames"
+  },
+  "miniGamesTitle": {
+    "message": "Minigames - Studio Hastag"
+  },
+  "clickToAccessGames": {
+    "message": "Klik hier om toegang te krijgen tot de spellen en uitdagingen"
+  },
+  "firstNameLabel": {
+    "message": "Voornaam"
+  },
+  "showFlashLabel": {
+    "message": "Bekijk Flash-uitdaging"
+  },
+  "keywordsLabel": {
+    "message": "Trefwoorden Afbeeldingen"
+  },
+  "searchPlaceholder": {
+    "message": "Zoek op Google..."
+  },
+  "optionalPlaceholder": {
+    "message": "Optioneel..."
+  },
+  "keywordsPlaceholder": {
+    "message": "Bijvoorbeeld: oceaanzonsondergang, cyberstad..."
+  },
+  "flashChallengeBadge": {
+    "message": "⚡ FLASH-UITDAGING"
+  },
+  "loadingText": {
+    "message": "Laden..."
+  },
+  "challengeCompletedBadge": {
+    "message": "🎉 Uitdaging al gehaald!"
+  },
+  "modeDefault": {
+    "message": "Standaard"
+  },
+  "modeTime": {
+    "message": "Afhankelijk van de tijd"
+  },
+  "modeCustom": {
+    "message": "Aangepast"
+  }
+}

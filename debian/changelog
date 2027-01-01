@@ -1,0 +1,17 @@
+newtabhastag (1.5) aurora; urgency=medium
+
+  * FIX: Use the customized new tab at startup.
+
+ -- Studio Hastag <contact@hastag.fr>  Fri, 01 Jan 2027 01:02:01 +0100
+
+newtabhastag (1.5) aurora; urgency=medium
+
+  * Alignment with Firefox: we use 1.5.
+
+ -- Studio Hastag <contact@hastag.fr>  Fri, 01 Jan 2027 00:05:14 +0100
+
+newtabhastag (1.0.0) aurora; urgency=medium
+
+  * Initial release.
+
+ -- Studio Hastag <contact@hastag.fr>  Thu, 31 Dec 2026 23:01:00 +0100

@@ -1,0 +1,104 @@
+{
+  "extensionName": {
+    "message": "Новая пользовательская вкладка"
+  },
+  "extensionDescription": {
+    "message": "Заменяет страницу новой вкладки настраиваемым интерфейсом."
+  },
+  "pageTitle": {
+    "message": "Новая вкладка"
+  },
+  "greetingMorning": {
+    "message": "Доброе утро"
+  },
+  "greetingLunch": {
+    "message": "Наслаждайтесь едой"
+  },
+  "greetingAfternoon": {
+    "message": "Добрый день"
+  },
+  "greetingEvening": {
+    "message": "Добрый вечер"
+  },
+  "greetingNight": {
+    "message": "Спокойной ночи"
+  },
+  "photoBy": {
+    "message": "Фото автора"
+  },
+  "flashChallengeTitle": {
+    "message": "Флэш-вызов"
+  },
+  "reachPrefix": {
+    "message": "Достигать"
+  },
+  "winXpSuffix": {
+    "message": "очков и заработайте 1000 XP!"
+  },
+  "endedText": {
+    "message": "Законченный"
+  },
+  "timeRemaining": {
+    "message": "Оставшееся время:"
+  },
+  "winnerSingular": {
+    "message": "победитель"
+  },
+  "winnersPlural": {
+    "message": "победители"
+  },
+  "dayUnit": {
+    "message": "дж"
+  },
+  "noActiveChallenge": {
+    "message": "Никаких задач в процессе"
+  },
+  "comeBackSoon": {
+    "message": "Возвращайтесь скорее и попытайтесь выиграть 1000 XP!"
+  },
+  "accessMiniGames": {
+    "message": "Доступ к мини-играм"
+  },
+  "miniGamesTitle": {
+    "message": "Мини-игры - Студия Hastag"
+  },
+  "clickToAccessGames": {
+    "message": "Нажмите здесь, чтобы получить доступ к играм и заданиям"
+  },
+  "firstNameLabel": {
+    "message": "Имя"
+  },
+  "showFlashLabel": {
+    "message": "Посмотреть Flash Challenge"
+  },
+  "keywordsLabel": {
+    "message": "Ключевые слова Изображения"
+  },
+  "searchPlaceholder": {
+    "message": "Искать в Google..."
+  },
+  "optionalPlaceholder": {
+    "message": "Необязательный..."
+  },
+  "keywordsPlaceholder": {
+    "message": "Пример: океанский закат, кибергород..."
+  },
+  "flashChallengeBadge": {
+    "message": "⚡ ВНЕШНИЙ ВЫЗОВ"
+  },
+  "loadingText": {
+    "message": "Загрузка..."
+  },
+  "challengeCompletedBadge": {
+    "message": "🎉Вызов уже решен!"
+  },
+  "modeDefault": {
+    "message": "По умолчанию"
+  },
+  "modeTime": {
+    "message": "В зависимости от времени"
+  },
+  "modeCustom": {
+    "message": "Обычай"
+  }
+}

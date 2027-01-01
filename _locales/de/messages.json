@@ -1,0 +1,104 @@
+{
+  "extensionName": {
+    "message": "Neue benutzerdefinierte Registerkarte"
+  },
+  "extensionDescription": {
+    "message": "Ersetzt die neue Registerkarte durch eine benutzerdefinierte Benutzeroberfläche."
+  },
+  "pageTitle": {
+    "message": "Neuer Tab"
+  },
+  "greetingMorning": {
+    "message": "Guten Morgen"
+  },
+  "greetingLunch": {
+    "message": "Genießen Sie Ihr Essen"
+  },
+  "greetingAfternoon": {
+    "message": "Guten Tag"
+  },
+  "greetingEvening": {
+    "message": "Guten Abend"
+  },
+  "greetingNight": {
+    "message": "Gute Nacht"
+  },
+  "photoBy": {
+    "message": "Foto von"
+  },
+  "flashChallengeTitle": {
+    "message": "Flash-Challenge"
+  },
+  "reachPrefix": {
+    "message": "Erreichen"
+  },
+  "winXpSuffix": {
+    "message": "Punkte und verdiene 1000 XP!"
+  },
+  "endedText": {
+    "message": "Fertig"
+  },
+  "timeRemaining": {
+    "message": "Verbleibende Zeit:"
+  },
+  "winnerSingular": {
+    "message": "Gewinner"
+  },
+  "winnersPlural": {
+    "message": "Gewinner"
+  },
+  "dayUnit": {
+    "message": "J"
+  },
+  "noActiveChallenge": {
+    "message": "Keine laufenden Herausforderungen"
+  },
+  "comeBackSoon": {
+    "message": "Kommen Sie bald wieder und versuchen Sie, 1000 XP zu gewinnen!"
+  },
+  "accessMiniGames": {
+    "message": "Greifen Sie auf die Minispiele zu"
+  },
+  "miniGamesTitle": {
+    "message": "Minispiele - Studio Hastag"
+  },
+  "clickToAccessGames": {
+    "message": "Klicken Sie hier, um auf die Spiele und Herausforderungen zuzugreifen"
+  },
+  "firstNameLabel": {
+    "message": "Vorname"
+  },
+  "showFlashLabel": {
+    "message": "Flash Challenge ansehen"
+  },
+  "keywordsLabel": {
+    "message": "Schlüsselwörter Bilder"
+  },
+  "searchPlaceholder": {
+    "message": "Auf Google suchen..."
+  },
+  "optionalPlaceholder": {
+    "message": "Optional..."
+  },
+  "keywordsPlaceholder": {
+    "message": "Beispiel: Sonnenuntergang am Meer, Cyber-Stadt ..."
+  },
+  "flashChallengeBadge": {
+    "message": "⚡ FLASH-HERAUSFORDERUNG"
+  },
+  "loadingText": {
+    "message": "Laden..."
+  },
+  "challengeCompletedBadge": {
+    "message": "🎉 Herausforderung bereits gemeistert!"
+  },
+  "modeDefault": {
+    "message": "Standardmäßig"
+  },
+  "modeTime": {
+    "message": "Je nach Uhrzeit"
+  },
+  "modeCustom": {
+    "message": "Brauch"
+  }
+}

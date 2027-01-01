@@ -1,0 +1,53 @@
+#!/bin/sh
+set -e
+
+extension_id='newtabhastag@extension.org'
+extension='/usr/share/newtabhastag/newtabhastag.xpi'
+extension_dir='/usr/lib/mozilla/extensions'
+link="$extension_dir/$extension_id.xpi"
+firefox_dirs='/usr/lib/firefox /usr/lib/firefox-esr /usr/lib64/firefox /usr/lib64/firefox-esr'
+
+case "$1" in
+    remove|deconfigure)
+        if [ -L "$link" ] && [ "$(readlink "$link")" = "$extension" ]; then
+            rm "$link"
+            rmdir "$extension_dir" 2>/dev/null || true
+        fi
+
+        for app_dir in $firefox_dirs; do
+            [ -d "$app_dir/distribution" ] || continue
+
+            distribution_dir="$app_dir/distribution"
+            extension_link="$distribution_dir/extensions/$extension_id.xpi"
+            if [ -L "$extension_link" ] && [ "$(readlink "$extension_link")" = "$extension" ]; then
+                rm "$extension_link"
+                rmdir "$distribution_dir/extensions" 2>/dev/null || true
+            fi
+
+            policy_file="$distribution_dir/policies.json"
+            policy_marker="/var/lib/newtabhastag/firefox-policy-$(basename "$app_dir")"
+            if [ -e "$policy_marker" ]; then
+                if [ -f "$policy_file" ] && cmp -s "$policy_file" - <<'EOF'
+{
+  "policies": {
+    "Homepage": {
+      "URL": "about:newtab",
+      "StartPage": "homepage-locked",
+      "Locked": true
+    }
+  }
+}
+EOF
+                then
+                    rm "$policy_file"
+                elif [ -e "$policy_file" ]; then
+                    echo "Keeping modified Firefox policies file: $policy_file" >&2
+                fi
+                rm -f "$policy_marker"
+            fi
+        done
+        rmdir /var/lib/newtabhastag 2>/dev/null || true
+        ;;
+esac
+
+#DEBHELPER#
