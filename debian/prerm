@@ -35,7 +35,7 @@ EOF
 }
 
 case "$1" in
-    remove|deconfigure)
+    upgrade|remove|deconfigure)
         if [ -L "$link" ] && [ "$(readlink "$link")" = "$extension" ]; then
             rm "$link"
             rmdir "$extension_dir" 2>/dev/null || true
@@ -51,9 +51,13 @@ case "$1" in
                 rmdir "$distribution_dir/extensions" 2>/dev/null || true
             fi
 
-            remove_managed_homepage_policy "$app_dir"
+            if [ "$1" != upgrade ]; then
+                remove_managed_homepage_policy "$app_dir"
+            fi
         done
-        rmdir /var/lib/newtabhastag 2>/dev/null || true
+        if [ "$1" != upgrade ]; then
+            rmdir /var/lib/newtabhastag 2>/dev/null || true
+        fi
         ;;
 esac
 

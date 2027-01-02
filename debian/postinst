@@ -18,6 +18,8 @@ install_extension_link() {
             echo "Refusing to replace conflicting Firefox extension link: $target_link" >&2
             exit 1
         fi
+        rm "$target_link"
+        ln -s "$extension" "$target_link"
     elif [ -e "$target_link" ]; then
         echo "Refusing to replace existing Firefox extension: $target_link" >&2
         exit 1
