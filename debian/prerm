@@ -5,8 +5,8 @@ extension_id='newtabhastag@extension.org'
 firefox_app_id='{ec8030f7-c20a-464f-9b0e-13a3a9e97384}'
 extension='/usr/share/newtabhastag/newtabhastag.xpi'
 mozilla_extension_root='/usr/lib/mozilla/extensions'
-extension_dir="$mozilla_extension_root/$firefox_app_id"
-link="$extension_dir/$extension_id.xpi"
+system_extension_dir="$mozilla_extension_root/$firefox_app_id"
+system_extension_link="$system_extension_dir/$extension_id.xpi"
 legacy_link="$mozilla_extension_root/$extension_id.xpi"
 firefox_dirs='/usr/lib/firefox /usr/lib/firefox-esr /usr/lib64/firefox /usr/lib64/firefox-esr'
 
@@ -37,16 +37,6 @@ EOF
     rm -f "$policy_marker"
 }
 
-remove_old_distribution_link() {
-    app_dir=$1
-    extension_link="$app_dir/distribution/extensions/$extension_id.xpi"
-
-    if [ -L "$extension_link" ] && [ "$(readlink "$extension_link")" = "$extension" ]; then
-        rm "$extension_link"
-        rmdir "${extension_link%/*}" 2>/dev/null || true
-    fi
-}
-
 remove_profile_extension() {
     profile=$1
     profile_extensions="$profile/extensions"
@@ -60,6 +50,11 @@ remove_profile_extension() {
     if [ -d "$profile_data_root" ] && [ ! -L "$profile_data_root" ]; then
         rm -rf "$profile_data"
         rmdir "$profile_data_root" 2>/dev/null || true
+    fi
+
+    profile_prefs="$profile/prefs.js"
+    if [ -f "$profile_prefs" ] && [ ! -L "$profile_prefs" ]; then
+        sed -i '/^user_pref("extensions\.installedDistroAddon\.newtabhastag@extension\.org",/d' "$profile_prefs"
     fi
 }
 
@@ -82,24 +77,28 @@ case "$1" in
     upgrade|remove|deconfigure)
         remove_profile_extensions
 
-        if [ -L "$link" ] && [ "$(readlink "$link")" = "$extension" ]; then
-            rm "$link"
-        fi
         if [ -L "$legacy_link" ] && [ "$(readlink "$legacy_link")" = "$extension" ]; then
             rm "$legacy_link"
         fi
+        if [ -L "$system_extension_link" ] && [ "$(readlink "$system_extension_link")" = "$extension" ]; then
+            rm "$system_extension_link"
+            rmdir "$system_extension_dir" 2>/dev/null || true
+        fi
 
         for app_dir in $firefox_dirs; do
-            [ -d "$app_dir/distribution" ] || continue
-            remove_old_distribution_link "$app_dir"
+            extension_link="$app_dir/distribution/extensions/$extension_id.xpi"
+            if [ -L "$extension_link" ] && [ "$(readlink "$extension_link")" = "$extension" ]; then
+                rm "$extension_link"
+                rmdir "${extension_link%/*}" 2>/dev/null || true
+            fi
 
-            if [ "$1" != upgrade ]; then
+            if [ "$1" != upgrade ] && [ -d "$app_dir/distribution" ]; then
                 remove_managed_homepage_policy "$app_dir"
             fi
         done
 
         if [ "$1" != upgrade ]; then
-            rmdir "$extension_dir" 2>/dev/null || true
+            rmdir "$system_extension_dir" 2>/dev/null || true
             rmdir "$mozilla_extension_root" 2>/dev/null || true
             rmdir /var/lib/newtabhastag 2>/dev/null || true
         fi
