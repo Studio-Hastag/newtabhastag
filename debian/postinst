@@ -26,6 +26,33 @@ install_extension_link() {
     fi
 }
 
+remove_managed_homepage_policy() {
+    app_dir=$1
+    policy_file="$app_dir/distribution/policies.json"
+    policy_marker="/var/lib/newtabhastag/firefox-policy-$(basename "$app_dir")"
+
+    [ -e "$policy_marker" ] || return 0
+
+    if [ -f "$policy_file" ] && cmp -s "$policy_file" - <<'EOF'
+{
+  "policies": {
+    "Homepage": {
+      "URL": "about:newtab",
+      "StartPage": "homepage-locked",
+      "Locked": true
+    }
+  }
+}
+EOF
+    then
+        rm "$policy_file"
+    elif [ -e "$policy_file" ]; then
+        echo "Keeping modified Firefox policies file: $policy_file" >&2
+    fi
+
+    rm -f "$policy_marker"
+}
+
 case "$1" in
     configure)
         install_extension_link "$link"
@@ -35,51 +62,9 @@ case "$1" in
 
             distribution_dir="$app_dir/distribution"
             install_extension_link "$distribution_dir/extensions/$extension_id.xpi"
-
-            policy_file="$distribution_dir/policies.json"
-            policy_marker="/var/lib/newtabhastag/firefox-policy-$(basename "$app_dir")"
-            if [ -e "$policy_file" ]; then
-                if [ ! -e "$policy_marker" ] && ! cmp -s "$policy_file" - <<'EOF'
-{
-  "policies": {
-    "Homepage": {
-      "URL": "about:newtab",
-      "StartPage": "homepage-locked",
-      "Locked": true
-    }
-  }
-}
-EOF
-                then
-                    echo "Leaving existing Firefox policies file unchanged: $policy_file" >&2
-                    echo "Merge the NewtabHastag Homepage policy into it to open the custom tab at startup." >&2
-                fi
-                continue
-            fi
-
-            temp_policy=$(mktemp "$distribution_dir/.policies.json.newtabhastag.XXXXXX")
-            cat > "$temp_policy" <<'EOF'
-{
-  "policies": {
-    "Homepage": {
-      "URL": "about:newtab",
-      "StartPage": "homepage-locked",
-      "Locked": true
-    }
-  }
-}
-EOF
-            chmod 0644 "$temp_policy"
-            if ln "$temp_policy" "$policy_file"; then
-                install -d /var/lib/newtabhastag
-                : > "$policy_marker"
-            elif [ ! -e "$policy_file" ]; then
-                rm -f "$temp_policy"
-                echo "Unable to install Firefox startup policy: $policy_file" >&2
-                exit 1
-            fi
-            rm -f "$temp_policy"
+            remove_managed_homepage_policy "$app_dir"
         done
+        rmdir /var/lib/newtabhastag 2>/dev/null || true
         ;;
 esac
 
