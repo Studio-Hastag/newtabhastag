@@ -1,5 +1,12 @@
 newtabhastag (1.7) aurora; urgency=medium
 
+  * Open the custom tab at Firefox startup without opening a duplicate
+    tab.
+
+ -- Studio Hastag <contact@hastag.fr>  Sat, 02 Jan 2027 13:17:56 +0100
+
+newtabhastag (1.7) aurora; urgency=medium
+
   * Open the custom tab at Firefox startup without opening a duplicate tab.
 
  -- Studio Hastag <contact@hastag.fr>  Sat, 02 Jan 2027 12:56:23 +0100
