@@ -1,3 +1,9 @@
+newtabhastag (1.8) aurora; urgency=medium
+
+  * Use google.com/search for the search box.
+
+ -- Studio Hastag <contact@hastag.fr>  Sat, 02 Jan 2027 14:19:40 +0100
+
 newtabhastag (1.7) aurora; urgency=medium
 
   * Open the custom tab at Firefox startup without opening a duplicate
