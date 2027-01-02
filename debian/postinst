@@ -2,9 +2,12 @@
 set -e
 
 extension_id='newtabhastag@extension.org'
+firefox_app_id='{ec8030f7-c20a-464f-9b0e-13a3a9e97384}'
 extension='/usr/share/newtabhastag/newtabhastag.xpi'
-extension_dir='/usr/lib/mozilla/extensions'
+mozilla_extension_root='/usr/lib/mozilla/extensions'
+extension_dir="$mozilla_extension_root/$firefox_app_id"
 link="$extension_dir/$extension_id.xpi"
+legacy_link="$mozilla_extension_root/$extension_id.xpi"
 firefox_dirs='/usr/lib/firefox /usr/lib/firefox-esr /usr/lib64/firefox /usr/lib64/firefox-esr'
 
 install_extension_link() {
@@ -19,12 +22,21 @@ install_extension_link() {
             exit 1
         fi
         rm "$target_link"
-        ln -s "$extension" "$target_link"
     elif [ -e "$target_link" ]; then
         echo "Refusing to replace existing Firefox extension: $target_link" >&2
         exit 1
-    else
-        ln -s "$extension" "$target_link"
+    fi
+
+    ln -s "$extension" "$target_link"
+}
+
+remove_old_distribution_link() {
+    app_dir=$1
+    extension_link="$app_dir/distribution/extensions/$extension_id.xpi"
+
+    if [ -L "$extension_link" ] && [ "$(readlink "$extension_link")" = "$extension" ]; then
+        rm "$extension_link"
+        rmdir "${extension_link%/*}" 2>/dev/null || true
     fi
 }
 
@@ -58,13 +70,13 @@ EOF
 remove_profile_extension() {
     profile=$1
     profile_extensions="$profile/extensions"
-    profile_data="$profile/browser-extension-data/$extension_id"
+    profile_data_root="$profile/browser-extension-data"
+    profile_data="$profile_data_root/$extension_id"
 
     if [ -d "$profile_extensions" ] && [ ! -L "$profile_extensions" ]; then
         rm -f "$profile_extensions/$extension_id.xpi"
     fi
 
-    profile_data_root="$profile/browser-extension-data"
     if [ -d "$profile_data_root" ] && [ ! -L "$profile_data_root" ]; then
         rm -rf "$profile_data"
         rmdir "$profile_data_root" 2>/dev/null || true
@@ -89,16 +101,19 @@ remove_profile_extensions() {
 case "$1" in
     configure)
         remove_profile_extensions
-        install_extension_link "$link"
+
+        if [ -L "$legacy_link" ] && [ "$(readlink "$legacy_link")" = "$extension" ]; then
+            rm "$legacy_link"
+        fi
 
         for app_dir in $firefox_dirs; do
             [ -d "$app_dir" ] || continue
-
-            distribution_dir="$app_dir/distribution"
-            install_extension_link "$distribution_dir/extensions/$extension_id.xpi"
+            remove_old_distribution_link "$app_dir"
             remove_managed_homepage_policy "$app_dir"
         done
         rmdir /var/lib/newtabhastag 2>/dev/null || true
+
+        install_extension_link "$link"
         ;;
 esac
 
