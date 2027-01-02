@@ -34,8 +34,40 @@ EOF
     rm -f "$policy_marker"
 }
 
+remove_profile_extension() {
+    profile=$1
+    profile_extensions="$profile/extensions"
+    profile_data="$profile/browser-extension-data/$extension_id"
+
+    if [ -d "$profile_extensions" ] && [ ! -L "$profile_extensions" ]; then
+        rm -f "$profile_extensions/$extension_id.xpi"
+    fi
+
+    profile_data_root="$profile/browser-extension-data"
+    if [ -d "$profile_data_root" ] && [ ! -L "$profile_data_root" ]; then
+        rm -rf "$profile_data"
+        rmdir "$profile_data_root" 2>/dev/null || true
+    fi
+}
+
+remove_profile_extensions() {
+    getent passwd | while IFS=: read -r _ _ _ _ _ home _; do
+        [ -d "$home" ] && [ ! -L "$home" ] || continue
+
+        for profile_root in "$home/.config/mozilla/firefox" "$home/.mozilla/firefox"; do
+            [ -d "$profile_root" ] && [ ! -L "$profile_root" ] || continue
+
+            for profile in "$profile_root"/*; do
+                [ -d "$profile" ] && [ ! -L "$profile" ] || continue
+                remove_profile_extension "$profile"
+            done
+        done
+    done
+}
+
 case "$1" in
     upgrade|remove|deconfigure)
+        remove_profile_extensions
         if [ -L "$link" ] && [ "$(readlink "$link")" = "$extension" ]; then
             rm "$link"
             rmdir "$extension_dir" 2>/dev/null || true
